@@ -2,6 +2,8 @@ import { access, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { writeFileAtomically } from "./lib/secure-io.mjs";
+import novemberCampaigns from "../research/dream-pickups-20261129.json" with { type: "json" };
+import novemberNews from "../research/dream-notices-20261129.json" with { type: "json" };
 
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(scriptDirectory, "..");
@@ -74,6 +76,7 @@ function normalizeName(value) {
 }
 
 const talentPayload = JSON.parse(await readFile(talentsPath, "utf8"));
+const allTalentIds = new Set(talentPayload.talents.map(({ id }) => id));
 const talentByName = new Map();
 for (const talent of talentPayload.talents) {
   for (const candidate of [talent.name, ...(talent.aliases ?? [])]) {
@@ -228,6 +231,7 @@ const heatedSummerDayPickupCards = [
 // General and selectable banners are separate draws; keep their IDs stable for
 // locally saved pull histories. Dates below are in-game times, not store promos.
 const recentPickupCampaigns = [
+  ...novemberCampaigns.pickupCampaigns,
   {
     id: "warm-chill-time",
     title: "포근한 칠 타임",
@@ -338,7 +342,7 @@ const pickups = [
       scheduleSourceUrl: campaign.scheduleSourceUrl,
       bannerImageUrl: campaign.bannerImageUrl,
       participantTalentIds: campaign.participantTalentIds,
-      scheduleNote: `${campaign.scheduleNote}${campaign.firstTenFree ? (variant === "standard" ? " 출시 100일 기념으로 일반형의 첫 10연차는 무료입니다." : " 선택형은 첫 10연차 무료 대상이 아닙니다.") : ""} 확인한 공지에 숫자 제공 비율이 없어 확률은 미확인으로 표시합니다.`,
+      scheduleNote: `${campaign.scheduleNote}${campaign.firstTenFree ? (variant === "standard" ? " 일반형의 첫 10연차는 무료입니다." : " 선택형은 첫 10연차 무료 대상이 아닙니다.") : ""} 확인한 공지에 숫자 제공 비율이 없어 확률은 미확인으로 표시합니다.`,
       cards: [],
     })),
   ),
@@ -474,6 +478,7 @@ const pickups = [
 ];
 
 const events = [
+  ...novemberCampaigns.events,
   {
     id: "autumn-night-under-one-roof-2026",
     title: "가을의 긴 밤, 한 지붕 아래",
@@ -710,6 +715,7 @@ const events = [
 ];
 
 const officialBroadcasts = [
+  ...novemberNews.officialBroadcasts,
   {
     id: "official-soda-pop-lagoon-2026-09-22",
     title: "대형 업데이트! 여름이다! 바다다! 대어다! ~신규 에어리어 발표~",
@@ -754,11 +760,11 @@ const officialBroadcasts = [
 ];
 
 const payload = {
-  checkedAt: "2026-11-09T20:59:10+09:00",
+  checkedAt: "2026-11-29T11:12:00+09:00",
   sourceUrl: "https://www.hololive-dreams.com/en",
   officialNewsUrl: "https://hololive.hololivepro.com/en/news/20260723-01-401/",
   sourceNote:
-    "11월 9일 확인 가능한 공식 X 공지와 QualiArts·COVER 발표문을 대조해 포근한 칠 타임 픽업, 가을의 긴 밤 이벤트·과제곡, 신규 곡·MV·육성 미션·11월 패스·멤버십 및 AGF·Anime Frontier 출전 공지를 갱신했습니다. 신규 픽업의 숫자 제공 비율과 무료 뽑기 조건은 확인하지 못해 추정하지 않습니다. 기존 이벤트·공식 방송·캐릭터와 과거 확률 자료는 보존했으며 이번에 전체 재검증하지 않았습니다.",
+    "11월 29일 확인한 공식 공지와 QualiArts·COVER 발표를 기준으로 가을·크리스마스 픽업, 이벤트와 공식 방송, 게임 업데이트 및 AGF 무대 정보를 갱신했습니다. 신규 픽업의 개별 제공 확률은 게임 내 공지에서 확인해 주세요.",
   launchDate: "2026-07-23",
   game: {
     title: "hololive Dreams",
@@ -860,6 +866,7 @@ const payload = {
   events,
   officialBroadcasts,
   notices: [
+    ...novemberNews.notices,
     {
       id: "zeta-love-mission-2026-11-07",
       title: "베스티아 제타 「LOVE MISSION♡」 추가",
@@ -899,14 +906,6 @@ const payload = {
       publishedOn: "2026-11-06",
       sourceLabel: "hololive production 공식 발표",
       sourceUrl: "https://hololivepro.com/news_en/20261106-01-277/",
-    },
-    {
-      id: "agf-korea-dreams-booth-2026",
-      title: "12월 4~6일 한국 AGF: 홀로도리 공식 부스 출전",
-      body: "일산 KINTEX에서 열리는 AGF 2026에 홀로도리 공식 부스가 출전할 예정입니다. 방문 특전, 게임 미니게임을 즐기는 무대, 홀로라이브 탤런트가 실시간으로 출연하는 무대 등을 예고했습니다. 출연자와 세부 운영 일정은 공식 후속 공지를 확인해 주세요.",
-      publishedOn: "2026-11-02",
-      sourceLabel: "hololive production 공식 발표",
-      sourceUrl: "https://hololivepro.com/news_en/20261102-01-275/",
     },
     {
       id: "version-1-2-101-2026-10-30",
@@ -1151,7 +1150,7 @@ for (const broadcast of officialBroadcasts) {
     throw new Error(`공식 방송 시작·종료 시각이 올바르지 않습니다: ${broadcast.id}`);
   }
   for (const talentId of broadcast.participantTalentIds) {
-    if (!dreamTalentIds.has(talentId)) {
+    if (!allTalentIds.has(talentId)) {
       throw new Error(`${broadcast.id}: 알 수 없는 출연자 ID입니다: ${talentId}`);
     }
   }
@@ -1271,7 +1270,7 @@ for (const pickup of pickups) {
     } else {
       pickupCardsById.set(card.id, card);
     }
-    if (!talentPayload.talents.some(({ id }) => id === card.talentId)) {
+    if (!allTalentIds.has(card.talentId)) {
       throw new Error(
         `${pickup.id}: talents.json에서 찾을 수 없는 픽업 멤버 ${card.talentId}`,
       );

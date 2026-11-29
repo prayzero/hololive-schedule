@@ -35,6 +35,7 @@ import {
 import "./dream.css";
 
 const STORAGE_KEY = "holo-now:dream-owned:v1";
+const NOTICE_PREVIEW_COUNT = 5;
 const MAX_STORED_CHARACTER_IDS = 1_000;
 const MAX_OWNED_CHARACTER_STORAGE_LENGTH = 256 * 1024;
 const SAFE_STORAGE_ID_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._:-]{0,119}$/;
@@ -169,6 +170,7 @@ export function DreamPage({
 }: DreamPageProps) {
   const [ownedIds, setOwnedIds] = useState<Set<string>>(readOwnedCharacters);
   const [storageError, setStorageError] = useState(false);
+  const [showAllNotices, setShowAllNotices] = useState(false);
   const [collectionFilter, setCollectionFilter] =
     useState<CollectionFilter>("ALL");
   const [ownedFilter, setOwnedFilter] = useState<OwnedFilter>("all");
@@ -197,16 +199,19 @@ export function DreamPage({
   const normalizedQuery = normalizeSearch(query);
   const visibleNotices = useMemo(
     () =>
-      [...(payload.notices ?? [])]
+      (panel === "event" ? payload.notices ?? [] : [])
         .filter((notice) =>
           includesSearch([notice.title, notice.body], normalizedQuery),
         )
         .sort((left, right) => right.publishedOn.localeCompare(left.publishedOn)),
-    [normalizedQuery, payload.notices],
+    [normalizedQuery, panel, payload.notices],
   );
+  const displayedNotices = normalizedQuery || showAllNotices
+    ? visibleNotices
+    : visibleNotices.slice(0, NOTICE_PREVIEW_COUNT);
   const visibleEvents = useMemo(
     () =>
-      (payload.events ?? [])
+      (panel === "event" ? payload.events : [])
         .map((event) => {
           const participantNames = (event.participantTalentIds ?? []).flatMap(
             (talentId) => {
@@ -250,18 +255,14 @@ export function DreamPage({
         .filter(({ chapters, matchesEvent }) =>
           normalizedQuery ? matchesEvent || chapters.length > 0 : true,
         ),
-    [normalizedQuery, payload.events, talentById],
+    [normalizedQuery, panel, payload.events, talentById],
   );
+  const nextEventByStart = useMemo(() => {
+    const starts = new Map(payload.events.map((event) => [Date.parse(event.startsAt), event]));
+    const times = [...starts.keys()].sort((left, right) => left - right);
+    return new Map(times.map((time, index) => [time, starts.get(times[index + 1])]));
+  }, [payload.events]);
   const orderedVisibleEvents = useMemo(() => {
-    const eventsByStart = [...payload.events].sort(
-      (left, right) => Date.parse(left.startsAt) - Date.parse(right.startsAt),
-    );
-    const nextEventById = new Map(
-      eventsByStart.map((event, index) => [
-        event.id,
-        eventsByStart[index + 1] ?? null,
-      ]),
-    );
     const statusOrder = {
       live: 0,
       upcoming: 1,
@@ -270,26 +271,20 @@ export function DreamPage({
     } as const;
     const nowTime = now.getTime();
 
-    return [...visibleEvents].sort((left, right) => {
-      const leftStatus = dreamEventTimingStatus(
-        left.event,
-        nowTime,
-        nextEventById.get(left.event.id),
-      );
-      const rightStatus = dreamEventTimingStatus(
-        right.event,
-        nowTime,
-        nextEventById.get(right.event.id),
-      );
+    return visibleEvents.map((entry) => {
+      const startsAt = Date.parse(entry.event.startsAt);
+      const nextEvent = nextEventByStart.get(startsAt);
+      const eventStatus = dreamEventTimingStatus(entry.event, nowTime, nextEvent);
+      return { ...entry, startsAt, nextEvent, eventStatus };
+    }).sort((left, right) => {
       const statusDifference =
-        statusOrder[leftStatus] - statusOrder[rightStatus];
+        statusOrder[left.eventStatus] - statusOrder[right.eventStatus];
       if (statusDifference !== 0) return statusDifference;
 
-      const startDifference =
-        Date.parse(left.event.startsAt) - Date.parse(right.event.startsAt);
-      return leftStatus === "upcoming" ? startDifference : -startDifference;
+      const startDifference = left.startsAt - right.startsAt;
+      return left.eventStatus === "upcoming" ? startDifference : -startDifference;
     });
-  }, [now, payload.events, visibleEvents]);
+  }, [now, nextEventByStart, visibleEvents]);
   const baseCharacters = useMemo<CollectionCharacter[]>(
     () =>
       [...payload.characters]
@@ -748,8 +743,8 @@ export function DreamPage({
                   <h3 id="dream-notices-title">새 공식 공지</h3>
                 </div>
               </header>
-              <ul className="dream-notice-list">
-                {visibleNotices.map((notice) => (
+              <ul className="dream-notice-list" id="dream-notice-list">
+                {displayedNotices.map((notice) => (
                   <li key={notice.id}>
                     <h4>{notice.title}</h4>
                     <time dateTime={notice.publishedOn}>
@@ -763,29 +758,23 @@ export function DreamPage({
                   </li>
                 ))}
               </ul>
+              {!normalizedQuery && visibleNotices.length > NOTICE_PREVIEW_COUNT ? (
+                <button
+                  className="dream-notice-toggle"
+                  type="button"
+                  aria-controls="dream-notice-list"
+                  aria-expanded={showAllNotices}
+                  onClick={() => setShowAllNotices((expanded) => !expanded)}
+                >
+                  {showAllNotices ? "이전 공지 접기" : `이전 공지 ${visibleNotices.length - NOTICE_PREVIEW_COUNT}건 더 보기`}
+                </button>
+              ) : null}
             </section>
           ) : null}
           {orderedVisibleEvents.length ? (
             <div className="dream-event-list">
-              {orderedVisibleEvents.map(({ event, chapters }) => {
+              {orderedVisibleEvents.map(({ event, chapters, nextEvent, eventStatus }) => {
                 const nowTime = now.getTime();
-                const eventStartsAt = new Date(event.startsAt).getTime();
-                const nextEvent = payload.events
-                  .filter(
-                    (candidate) =>
-                      candidate.id !== event.id &&
-                      new Date(candidate.startsAt).getTime() > eventStartsAt,
-                  )
-                  .sort(
-                    (left, right) =>
-                      new Date(left.startsAt).getTime() -
-                      new Date(right.startsAt).getTime(),
-                  )[0];
-                const eventStatus = dreamEventTimingStatus(
-                  event,
-                  nowTime,
-                  nextEvent,
-                );
                 const participantIds = event.participantTalentIds?.length
                   ? event.participantTalentIds
                   : [...new Set(event.chapters.map((chapter) => chapter.talentId))];

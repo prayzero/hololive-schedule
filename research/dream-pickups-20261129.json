@@ -1,0 +1,103 @@
+{
+  "pickupCampaigns": [
+    {
+      "id": "christmas-moment",
+      "title": "마음 설레는 크리스마스 모먼트",
+      "nativeTitle": "心舞うクリスマスモーメント",
+      "members": "미코·루나·이나니스·시오리",
+      "costumeLabel": "크리스마스",
+      "firstTenFree": true,
+      "participantTalentIds": ["sakura-miko", "himemori-luna", "ninomae-inanis", "shiori-novella"],
+      "startsAt": "2026-11-26T11:00:00+09:00",
+      "endsAt": "2026-12-06T10:59:59+09:00",
+      "announcedOn": "2026-11-24",
+      "sourceUrl": "https://x.com/hololive_dreams/status/2125772885461795313",
+      "scheduleSourceUrl": "https://www.gamer.ne.jp/news/202611250005/",
+      "bannerImageUrl": "https://pbs.twimg.com/media/HYA880kaoAACaeu.jpg",
+      "scheduleNote": "크리스마스 의상의 신규 멤버를 획득하면 해당 멤버의 파크 의상과 라이브 의상을 받습니다. 선택형에서는 4명 중 한 명의 출현율을 더 높일 수 있습니다."
+    },
+    {
+      "id": "autumn-outing",
+      "title": "화창한 가을에 나들이를♪",
+      "nativeTitle": "うららかな秋にお出かけを♪",
+      "members": "로보코상·페코라·아이리스·네네·레이네",
+      "costumeLabel": "가을 사복",
+      "participantTalentIds": ["robocosan", "usada-pekora", "irys", "momosuzu-nene", "pavolia-reine"],
+      "startsAt": "2026-11-14T11:00:00+09:00",
+      "endsAt": "2026-11-26T10:59:59+09:00",
+      "announcedOn": "2026-11-14",
+      "sourceUrl": "https://x.com/hololive_dreams/status/2121423606706249762",
+      "scheduleSourceUrl": "https://www.gamer.ne.jp/news/202611140003/",
+      "bannerImageUrl": "https://pbs.twimg.com/media/HXDLkUjaoAAy3oC.jpg",
+      "scheduleNote": "가을 사복 차림의 신규 멤버 5명이 동시에 등장했습니다. 각 멤버를 획득하면 파크 의상과 라이브 의상을 받습니다. 선택형에서는 5명 중 한 명의 출현율을 더 높일 수 있습니다."
+    }
+  ],
+  "events": [
+    {
+      "id": "twinkle-night-2026",
+      "title": "동심이 춤추는 Twinkle Night",
+      "nativeTitle": "童心踊るTwinkle Night",
+      "subtitle": "미코·루나·이나니스·시오리의 크리스마스 포인트 랠리입니다. 라이브와 미니게임에서 이벤트 Pt와 배지를 모을 수 있습니다. 이벤트곡은 유닛곡 Holiday Dream과 솔로곡 SUNAO, 絶対忠誠♡なのなのら！, TAKO∞TAKOVER, Whisper Whisper Whisper입니다.",
+      "startsAt": "2026-11-26T12:00:00+09:00",
+      "endsAt": "2026-12-04T19:59:59+09:00",
+      "sourceLabel": "hololive Dreams 공식 X 이벤트 공지",
+      "sourceUrl": "https://x.com/hololive_dreams/status/2125788935041466543",
+      "scheduleSourceUrl": "https://www.gamer.ne.jp/news/202611250005/",
+      "songsSourceUrl": "https://www.gamer.ne.jp/news/202611250005/",
+      "imageUrl": "https://pbs.twimg.com/media/HYBLOHdaUAA26BG.jpg",
+      "participantTalentIds": ["sakura-miko", "himemori-luna", "ninomae-inanis", "shiori-novella"],
+      "chapters": []
+    },
+    {
+      "id": "whistling-wind-walk-2026",
+      "title": "찬바람 따라 걷는 산책♪",
+      "nativeTitle": "木枯らしウォークアラウンド♪",
+      "subtitle": "이틀마다 주인공이 바뀌는 스포트라이트 이벤트입니다. 각 챕터에서 탤런트의 신곡에 도전하고 이벤트 Pt로 해당 챕터의 순위를 겨룹니다.",
+      "startsAt": "2026-11-14T20:00:00+09:00",
+      "endsAt": "2026-11-24T19:59:59+09:00",
+      "sourceLabel": "hololive Dreams 공식 X 이벤트 공지",
+      "sourceUrl": "https://x.com/hololive_dreams/status/2121090680931910098",
+      "scheduleSourceUrl": "https://www.gamer.ne.jp/news/202611140003/",
+      "songsSourceUrl": "https://x.com/hololive_dreams/status/2121098230981075171",
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2121048026773073920/img/xK0p1_yJg3itBHC7.jpg",
+      "participantTalentIds": ["robocosan", "usada-pekora", "irys", "momosuzu-nene", "pavolia-reine"],
+      "chapters": [
+        {
+          "talentId": "robocosan",
+          "songTitle": "微熱",
+          "startsAt": "2026-11-14T20:00:00+09:00",
+          "endsAt": "2026-11-16T19:59:59+09:00",
+          "imageUrl": "https://pbs.twimg.com/media/HW-H-o2a8AEUq1a.jpg"
+        },
+        {
+          "talentId": "usada-pekora",
+          "songTitle": "ぺこらいざー",
+          "startsAt": "2026-11-16T20:00:00+09:00",
+          "endsAt": "2026-11-18T19:59:59+09:00",
+          "imageUrl": "https://pbs.twimg.com/media/HW_IkPfaAAAnE8L.jpg"
+        },
+        {
+          "talentId": "irys",
+          "songTitle": "Burning hope",
+          "startsAt": "2026-11-18T20:00:00+09:00",
+          "endsAt": "2026-11-20T19:59:59+09:00",
+          "imageUrl": "https://pbs.twimg.com/media/HW-LIb_aAAAnsVp.jpg"
+        },
+        {
+          "talentId": "momosuzu-nene",
+          "songTitle": "前略、君に捧げるらびゅそんぐ！",
+          "startsAt": "2026-11-20T20:00:00+09:00",
+          "endsAt": "2026-11-22T19:59:59+09:00",
+          "imageUrl": "https://pbs.twimg.com/media/HW-MVEfagAABfD_.jpg"
+        },
+        {
+          "talentId": "pavolia-reine",
+          "songTitle": "Halulu",
+          "startsAt": "2026-11-22T20:00:00+09:00",
+          "endsAt": "2026-11-24T19:59:59+09:00",
+          "imageUrl": "https://pbs.twimg.com/media/HW-NidzasAAimwX.jpg"
+        }
+      ]
+    }
+  ]
+}

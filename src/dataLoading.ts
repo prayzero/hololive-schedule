@@ -37,7 +37,7 @@ export async function loadSiteResource<K extends ResourceKey>(
   if (signal.aborted) abort();
   const timeout = setTimeout(abort, timeoutMs);
   try {
-    const response = await fetcher(url, { cache: "no-store", signal: controller.signal });
+    const response = await fetcher(url, { cache: "no-cache", signal: controller.signal });
     if (!response.ok) throw new Error("HTTP failure");
     const payload: unknown = await response.json();
     if (!validateSiteResourcePayload(key, payload)) {

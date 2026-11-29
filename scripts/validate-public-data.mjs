@@ -54,6 +54,7 @@ const approvedDreamHosts = new Set([
   "apps.apple.com",
   "game8.jp",
   "hololive.hololivepro.com",
+  "hololive10th-anniversary.hololivepro.com",
   "hololivepro.com",
   "images.microcms-assets.io",
   "is1-ssl.mzstatic.com",
@@ -77,6 +78,8 @@ await validateIndexSecurityPolicy();
 
 let totalBytes = 0;
 let checkedValues = 0;
+let rosterIds = new Set();
+let dreamBroadcasts = [];
 
 for (const path of jsonPaths) {
   let contents;
@@ -108,6 +111,19 @@ for (const path of jsonPaths) {
 
   validateKnownShape(path, payload);
   await validatePayload(path, payload);
+  if (path === resolve(dataRoot, "talents.json")) {
+    rosterIds = new Set(payload.talents.map(({ id }) => id));
+  }
+  if (path === resolve(dataRoot, "hololive-dreams.json")) {
+    dreamBroadcasts = payload.officialBroadcasts;
+  }
+}
+
+// Official streams can invite talents who have no playable character.
+for (const broadcast of dreamBroadcasts) {
+  if (broadcast.participantTalentIds.some((id) => !rosterIds.has(id))) {
+    fail(resolve(dataRoot, "hololive-dreams.json"), `broadcast ${broadcast.id} references an unknown talent`);
+  }
 }
 
 console.log(
@@ -625,8 +641,7 @@ function validateHololiveDreams(filePath, payload) {
       broadcast.participantTalentIds.length < 1 ||
       broadcast.participantTalentIds.length > 30 ||
       new Set(broadcast.participantTalentIds).size !==
-        broadcast.participantTalentIds.length ||
-      broadcast.participantTalentIds.some((talentId) => !talentIds.has(talentId))
+        broadcast.participantTalentIds.length
     ) {
       fail(filePath, "hololive Dreams broadcast has invalid participants");
     }

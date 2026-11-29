@@ -62,6 +62,7 @@ import {
 import { MusicPage } from "./music/MusicPage";
 import {
   broadcastSearchValues,
+  indexBroadcastTalents,
   talentSearchValues,
 } from "./scheduleSearch";
 import { includesSearch, normalizeSearch } from "./search";
@@ -70,6 +71,7 @@ import type {
   CollectionCatalogPayload,
   CuratedEvent,
   MusicPayload,
+  ScheduleArchiveMonth,
   ScheduleEntry,
   SchedulePayload,
   SoloLive,
@@ -157,6 +159,11 @@ type DreamPanel = "collection" | "event" | "pickup" | "calculator";
 type YouTubeCategoryFilter = "all" | YouTubeLiveCategory;
 type BroadcastStatus = "live" | "upcoming" | "ended" | "unknown";
 type EventStatus = "ongoing" | "upcoming" | "ended";
+type CachedScheduleArchive = {
+  indexMonth: ScheduleArchiveMonth;
+  generatedAt: string;
+  entries: ScheduleEntry[];
+};
 
 type ConcertItem =
   | {
@@ -1081,7 +1088,7 @@ export default function App() {
     message: string;
   } | null>(null);
   const [archiveMonths, setArchiveMonths] = useState(
-    () => new Map<string, ScheduleEntry[]>(),
+    () => new Map<string, CachedScheduleArchive>(),
   );
   const [musicData, setMusicData] = useState<MusicPayload | null>(null);
   const [musicError, setMusicError] = useState<string | null>(null);
@@ -1149,7 +1156,7 @@ export default function App() {
     const scheduleRefresh = (delayMs: number) => {
       if (refreshTimer !== null) window.clearTimeout(refreshTimer);
       nextRefreshAt = Date.now() + delayMs;
-      refreshTimer = window.setTimeout(() => void loadData(), delayMs);
+      refreshTimer = window.setTimeout(refreshIfStale, delayMs);
     };
 
     async function loadData() {
@@ -1191,14 +1198,14 @@ export default function App() {
       }
     }
 
-    const refreshIfStale = () => {
+    function refreshIfStale() {
       if (
         document.visibilityState === "visible" &&
         Date.now() >= nextRefreshAt
       ) {
         void loadData();
       }
-    };
+    }
 
     void loadData();
     window.addEventListener("focus", refreshIfStale);
@@ -1523,20 +1530,23 @@ export default function App() {
     (entry) => entry.date === selectedDate,
   );
   const selectedMonth = selectedDate.slice(0, 7);
+  const indexMonth = data.scheduleIndex?.months.find((item) => item.month === selectedMonth);
+  const cachedArchive = archiveMonths.get(selectedMonth);
+  const selectedArchive = cachedArchive?.entries;
+  // Each refreshed index supplies a new month record, even when the entry count is unchanged.
+  const needsArchive = indexMonth && cachedArchive?.indexMonth !== indexMonth;
   const scheduleLoading = (!data.schedule && !dataErrors.schedule) ||
     (!selectedDayInCurrentSchedule && (
       (!data.scheduleIndex && !dataErrors.scheduleIndex) ||
-      (data.scheduleIndex?.months.some((item) => item.month === selectedMonth) &&
-        !archiveMonths.has(selectedMonth) && !activeArchiveError)
+      (needsArchive && !selectedArchive && !activeArchiveError)
     ));
 
   const hololiveSchedule = useMemo(() => {
     const entriesByVideoId = new Map<string, ScheduleEntry>();
 
-    [...archiveMonths.values()]
-      .flat()
-      .filter(isHololiveScheduleEntry)
-      .forEach((entry) => entriesByVideoId.set(entry.videoId, entry));
+    for (const entry of selectedArchive ?? []) {
+      if (isHololiveScheduleEntry(entry)) entriesByVideoId.set(entry.videoId, entry);
+    }
     currentSchedule.forEach((entry) =>
       entriesByVideoId.set(entry.videoId, entry),
     );
@@ -1544,21 +1554,12 @@ export default function App() {
     return [...entriesByVideoId.values()].sort((a, b) =>
       String(a.startsAt ?? "").localeCompare(String(b.startsAt ?? "")),
     );
-  }, [archiveMonths, currentSchedule]);
+  }, [selectedArchive, currentSchedule]);
 
-  const talentForBroadcast = (entry: ScheduleEntry): Talent | undefined => {
-    const entryName = normalizeSearch(entry.name);
-    return talents.find((talent) =>
-      talentSearchValues(talent).some((value) => {
-        const normalizedValue = normalizeSearch(value);
-        return (
-          normalizedValue === entryName ||
-          (normalizedValue.length >= 3 && entryName.includes(normalizedValue)) ||
-          (entryName.length >= 3 && normalizedValue.includes(entryName))
-        );
-      }),
-    );
-  };
+  const broadcastTalents = useMemo(
+    () => indexBroadcastTalents(hololiveSchedule, talents),
+    [hololiveSchedule, talents],
+  );
 
   const dateOptions = useMemo(() => {
     if (data.scheduleIndex?.dates.length) {
@@ -1612,19 +1613,8 @@ export default function App() {
   }, [dateOptions, selectedDate]);
 
   useEffect(() => {
-    const month = selectedDate.slice(0, 7);
-    const hasArchivedMonth = archiveMonths.has(month);
-    const monthExists = data.scheduleIndex?.months.some(
-      (item) => item.month === month,
-    );
-
-    if (
-      view !== "schedule" ||
-      !monthExists ||
-      hasArchivedMonth
-    ) {
-      return;
-    }
+    if (view !== "schedule" || !indexMonth || !needsArchive) return;
+    const month = selectedMonth;
 
     const controller = new AbortController();
     const archiveTimeout = window.setTimeout(() => {
@@ -1639,7 +1629,7 @@ export default function App() {
     void fetch(
       `${BASE_URL}data/schedule-archive/${encodeURIComponent(month)}.json`,
       {
-        cache: "no-store",
+        cache: "no-cache",
         signal: controller.signal,
       },
     )
@@ -1656,7 +1646,12 @@ export default function App() {
         if (controller.signal.aborted) return;
         setArchiveMonths((previous) => {
           const next = new Map(previous);
-          next.set(month, payload.entries);
+          const cached = previous.get(month);
+          next.set(month, {
+            indexMonth,
+            generatedAt: payload.generatedAt,
+            entries: cached?.generatedAt === payload.generatedAt ? cached.entries : payload.entries,
+          });
           return next;
         });
       })
@@ -1679,10 +1674,10 @@ export default function App() {
       controller.abort();
     };
   }, [
-    archiveMonths,
-    data.scheduleIndex,
+    indexMonth,
+    needsArchive,
     dataReloadRequest,
-    selectedDate,
+    selectedMonth,
     view,
   ]);
 
@@ -1733,7 +1728,7 @@ export default function App() {
         }
 
         return includesQuery(
-          broadcastSearchValues(entry, talentForBroadcast(entry)),
+          broadcastSearchValues(entry, broadcastTalents.get(entry.name)),
           normalizedQuery,
         );
       }),
@@ -1744,7 +1739,7 @@ export default function App() {
       normalizedQuery,
       now,
       selectedDate,
-      talents,
+      broadcastTalents,
     ],
   );
 
@@ -2783,7 +2778,7 @@ export default function App() {
                         target="_blank"
                         rel="noreferrer"
                       >
-                        {talentForBroadcast(entry)?.nameKo ?? entry.name}
+                        {broadcastTalents.get(entry.name)?.nameKo ?? entry.name}
                         <ArrowUpRight size={14} aria-hidden="true" />
                       </a>
                     ))}
@@ -2802,7 +2797,7 @@ export default function App() {
                 ) : nextBroadcast ? (
                   <div>
                     <strong>
-                      {talentForBroadcast(nextBroadcast)?.nameKo ??
+                      {broadcastTalents.get(nextBroadcast.name)?.nameKo ??
                         nextBroadcast.name}
                     </strong>
                     <span>
@@ -2875,7 +2870,7 @@ export default function App() {
                     entry={entry}
                     now={now}
                     scheduleIsFresh={isScheduleFresh}
-                    talent={talentForBroadcast(entry)}
+                    talent={broadcastTalents.get(entry.name)}
                     onTalentSelect={selectTalent}
                   />
                 ))}

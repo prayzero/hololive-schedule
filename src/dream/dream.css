@@ -112,6 +112,16 @@
   margin-bottom: 22px;
 }
 
+.dream-notice-toggle {
+  margin-top: 18px;
+  padding: 9px 14px;
+  color: var(--dream-purple-dark);
+  background: white;
+  border: 1px solid #dedff4;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
 .dream-notice-list {
   display: grid;
   gap: 18px;

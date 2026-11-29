@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readdirSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -128,4 +128,13 @@ test("schedule search uses the displayed roster identity and actual branch", () 
     search.includesSearch(values, search.normalizeSearch("JP")),
     false,
   );
+});
+
+test("schedule channel names distinguish member aliases from groups and shared channels", () => {
+  const { talents } = JSON.parse(readFileSync(resolve("public/data/talents.json"), "utf8"));
+  const channels = ["FLOW GLOW", "ReGLOSS", "FUWAMOCO", "フワモコ", "フワワ・アビスガード", "Elizabeth Sub"];
+  const matches = scheduleSearch.indexBroadcastTalents(channels.map((name) => ({ name })), talents);
+  for (const group of channels.slice(0, 4)) assert.equal(matches.get(group), undefined, group);
+  assert.equal(matches.get("フワワ・アビスガード")?.id, "fuwawa-abyssgard");
+  assert.equal(matches.get("Elizabeth Sub")?.id, "elizabeth-rose-bloodflame");
 });

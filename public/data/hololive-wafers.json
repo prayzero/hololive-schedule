@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-09-16T03:30:37.202Z",
-  "sourceNote": "반다이 공식 제품 페이지의 수집형 웨하스 8종·301장과 2026년 11월 발매 예정 vol.7의 공식 발표를 정리했습니다. vol.6은 2026년 8월 31일 발매됐으며, vol.7은 전체 카드 이미지 공개 전까지 출시 안내로 표시합니다.",
+  "checkedAt": "2026-12-02T09:45:48.308Z",
+  "sourceNote": "반다이 공식 제품 페이지의 수집형 웨하스 9종·333장을 정리했습니다. vol.7(전 32종)은 2026년 11월 16일 발매됐으며 공식 카드 시트를 반영했습니다.",
   "sourceUrls": [
     "https://www.bandai.co.jp/candy/characters/character462/index.html",
     "https://www.bandai.co.jp/candy/products/2022/4549660699910000.html",
@@ -13,15 +13,7 @@
     "https://www.bandai.co.jp/candy/products/2026/4570117930829000.html",
     "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html"
   ],
-  "upcomingReleases": [
-    {
-      "id": "hololive-production-wafer-vol7-2026",
-      "name": "웨하스 vol.7",
-      "releaseMonth": "2026-11",
-      "cardCount": 32,
-      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html"
-    }
-  ],
+  "upcomingReleases": [],
   "releases": [
     {
       "id": "hololive-wafer-2022",
@@ -118,6 +110,18 @@
       "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Ivg/000000485690N1h3QWjX806sgiNrnjVaeFxWmCozH0SyAIvg.jpg",
       "cardCount": 30,
       "sortOrder": 8
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026",
+      "name": "ホロライブプロダクション ウエハースvol.7",
+      "shortName": "웨하스 vol.7",
+      "releaseDate": "2026-11-16",
+      "category": "반다이 수집형 메탈릭 웨하스 카드",
+      "series": "bandai-hololive-wafer",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/1et/000000494694DEuA4CqbZyAyMHnyErmQUKGchInLlNPX21et.jpg",
+      "cardCount": 32,
+      "sortOrder": 9
     }
   ],
   "rarities": [
@@ -6253,6 +6257,646 @@
       ],
       "variantLabel": "메탈릭 멤버 카드",
       "sortOrder": 301
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-usada-pekora",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "01",
+      "title": "兎田ぺこら",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/0Tw/000000494698jj7ShYRTYAOdnDvTpOXO5JgWBPJUrAozD0Tw.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "24% 3.4%",
+      "memberNames": [
+        "兎田ぺこら"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 302
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-shiranui-flare",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "02",
+      "title": "不知火フレア",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/0Tw/000000494698jj7ShYRTYAOdnDvTpOXO5JgWBPJUrAozD0Tw.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "76% 3.4%",
+      "memberNames": [
+        "不知火フレア"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 303
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-shirogane-noel",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "03",
+      "title": "白銀ノエル",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/0Tw/000000494698jj7ShYRTYAOdnDvTpOXO5JgWBPJUrAozD0Tw.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "24% 91.6%",
+      "memberNames": [
+        "白銀ノエル"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 304
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-houshou-marine",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "04",
+      "title": "宝鐘マリン",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/0Tw/000000494698jj7ShYRTYAOdnDvTpOXO5JgWBPJUrAozD0Tw.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "76% 91.6%",
+      "memberNames": [
+        "宝鐘マリン"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 305
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-tsunomaki-watame",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "05",
+      "title": "角巻わため",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 3.4%",
+      "memberNames": [
+        "角巻わため"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 306
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-tokoyami-towa",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "06",
+      "title": "常闇トワ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 3.4%",
+      "memberNames": [
+        "常闇トワ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 307
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-himemori-luna",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "07",
+      "title": "姫森ルーナ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 3.4%",
+      "memberNames": [
+        "姫森ルーナ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 308
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-yukihana-lamy",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "08",
+      "title": "雪花ラミィ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 91.6%",
+      "memberNames": [
+        "雪花ラミィ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 309
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-momosuzu-nene",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "09",
+      "title": "桃鈴ねね",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 91.6%",
+      "memberNames": [
+        "桃鈴ねね"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 310
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-shishiro-botan",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "10",
+      "title": "獅白ぼたん",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 91.6%",
+      "memberNames": [
+        "獅白ぼたん"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 311
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-omaru-polka",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "11",
+      "title": "尾丸ポルカ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 3.4%",
+      "memberNames": [
+        "尾丸ポルカ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 312
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-laplus-darknesss",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "12",
+      "title": "ラプラス・ダークネス",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 3.4%",
+      "memberNames": [
+        "ラプラス・ダークネス"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 313
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-takane-lui",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "13",
+      "title": "鷹嶺ルイ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 3.4%",
+      "memberNames": [
+        "鷹嶺ルイ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 314
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-hakui-koyori",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "14",
+      "title": "博衣こより",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 91.6%",
+      "memberNames": [
+        "博衣こより"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 315
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-kazama-iroha",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "15",
+      "title": "風真いろは",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 91.6%",
+      "memberNames": [
+        "風真いろは"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 316
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-vestia-zeta",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "16",
+      "title": "ベスティア・ゼータ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 91.6%",
+      "memberNames": [
+        "ベスティア・ゼータ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 317
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-kaela-kovalskia",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "17",
+      "title": "カエラ・コヴァルスキア",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 3.4%",
+      "memberNames": [
+        "カエラ・コヴァルスキア"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 318
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-kobo-kanaeru",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "18",
+      "title": "こぼ・かなえる",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 3.4%",
+      "memberNames": [
+        "こぼ・かなえる"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 319
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-shiori-novella",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "19",
+      "title": "シオリ・ノヴェラ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 3.4%",
+      "memberNames": [
+        "シオリ・ノヴェラ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 320
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-koseki-bijou",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "20",
+      "title": "古石ビジュー",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 91.6%",
+      "memberNames": [
+        "古石ビジュー"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 321
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-nerissa-ravencroft",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "21",
+      "title": "ネリッサ・レイヴンクロフト",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 91.6%",
+      "memberNames": [
+        "ネリッサ・レイヴンクロフト"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 322
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-fuwawa-abyssgard",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "22",
+      "title": "フワワ・アビスガード",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 91.6%",
+      "memberNames": [
+        "フワワ・アビスガード"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 323
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-mococo-abyssgard",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "23",
+      "title": "モココ・アビスガード",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 3.4%",
+      "memberNames": [
+        "モココ・アビスガード"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 324
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-elizabeth-rose-bloodflame",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "24",
+      "title": "エリザベス・ローズ・ブラッドフレイム",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 3.4%",
+      "memberNames": [
+        "エリザベス・ローズ・ブラッドフレイム"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 325
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-gigi-murin",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "25",
+      "title": "ジジ・ムリン",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 3.4%",
+      "memberNames": [
+        "ジジ・ムリン"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 326
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-cecilia-immergreen",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "26",
+      "title": "セシリア・イマーグリーン",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "2.5% 91.6%",
+      "memberNames": [
+        "セシリア・イマーグリーン"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 327
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-raora-panthera",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "27",
+      "title": "ラオーラ・パンテーラ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "50% 91.6%",
+      "memberNames": [
+        "ラオーラ・パンテーラ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 328
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-hibikisaki-riona",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "28",
+      "title": "響咲リオナ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "97.3% 91.6%",
+      "memberNames": [
+        "響咲リオナ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 329
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-koganei-niko",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "29",
+      "title": "虎金妃笑虎",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/3SF/000000494718QPAPWGU9J8anYnOaCxgrNpSF1VniKhWed3SF.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "24% 3.4%",
+      "memberNames": [
+        "虎金妃笑虎"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 330
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-mizumiya-suu",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "30",
+      "title": "水宮枢",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/3SF/000000494718QPAPWGU9J8anYnOaCxgrNpSF1VniKhWed3SF.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "76% 3.4%",
+      "memberNames": [
+        "水宮枢"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 331
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-rindo-chihaya",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "31",
+      "title": "輪堂千速",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/3SF/000000494718QPAPWGU9J8anYnOaCxgrNpSF1VniKhWed3SF.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "24% 91.6%",
+      "memberNames": [
+        "輪堂千速"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 332
+    },
+    {
+      "id": "hololive-production-wafer-vol7-2026-member-kikirara-vivi",
+      "releaseIds": [
+        "hololive-production-wafer-vol7-2026"
+      ],
+      "cardNumber": "32",
+      "title": "綺々羅々ヴィヴィ",
+      "rarityId": "wafer-member-card",
+      "series": "bandai-hololive-wafer",
+      "releaseDate": "2026-11-16",
+      "sourceUrl": "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+      "imageUrl": "https://www.bandai.co.jp/candy/published/bnc_files/product/3SF/000000494718QPAPWGU9J8anYnOaCxgrNpSF1VniKhWed3SF.jpg",
+      "imageSize": "322.6% 218.6%",
+      "imagePosition": "76% 91.6%",
+      "memberNames": [
+        "綺々羅々ヴィヴィ"
+      ],
+      "variantLabel": "메탈릭 멤버 카드",
+      "sortOrder": 333
     }
   ]
 }

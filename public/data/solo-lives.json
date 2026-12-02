@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-09-16T12:42:00+09:00",
+  "checkedAt": "2026-12-02T18:45:00+09:00",
   "sourceUrl": "https://hololive.hololivepro.com/events-archive/",
   "sourceNote": "hololive/COVER 및 공식 주최·레이블 페이지에서 단독·원맨 공연으로 확인되는 주요 기록입니다. 공동 형식 공연은 각 솔로 헤드라이너에 연결했습니다.",
   "lives": [
@@ -753,6 +753,21 @@
       "format": "현장 솔로 라이브 · 시간·티켓 추후 공개",
       "imageUrl": "https://hololive.hololivepro.com/wp-content/uploads/2026/09/260912_sub2_07.webp",
       "sourceUrl": "https://hololive.hololivepro.com/news/20260912-02-83/",
+      "note": "첫 솔로 라이브"
+    },
+    {
+      "id": "yukihana-lamy-promesse-de-neige-2027",
+      "memberId": "yukihana-lamy",
+      "title": "雪花ラミィ 1st LIVE “Promesse de neige” Supported By 明利酒類",
+      "titleKo": "유키하나 라미 1st LIVE ‘Promesse de neige’",
+      "startsAt": "2027-02-26T18:00:00+09:00",
+      "endsAt": "2027-02-26T21:00:00+09:00",
+      "dateLabel": "2027. 02. 26",
+      "city": "도쿄",
+      "venue": "도쿄 가든 시어터",
+      "format": "현장 솔로 라이브 · 입장 17:00 / 방송 17:30 / 공연 18:00",
+      "imageUrl": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261129_main_3jnfd92.webp",
+      "sourceUrl": "https://hololive.hololivepro.com/events/promesse-de-neige/",
       "note": "첫 솔로 라이브"
     }
   ]

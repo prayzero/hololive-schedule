@@ -463,6 +463,33 @@ const releaseDefinitions = [
       memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/xcv/000000485710DKIxMpb7UvvMTtUk5fG0022A8Cuhwheuexcv.jpg", ["ouro-kronii", "hakos-baelz", "otonose-kanade", "ichijou-ririka", "juufuutei-raden", "todoroki-hajime"], "six"),
     ],
   },
+  {
+    id: "hololive-production-wafer-vol7-2026",
+    name: "ホロライブプロダクション ウエハースvol.7",
+    shortName: "웨하스 vol.7",
+    releaseDate: "2026-11-16",
+    sourceUrl:
+      "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
+    productImageUrl:
+      "https://www.bandai.co.jp/candy/published/bnc_files/product/1et/000000494694DEuA4CqbZyAyMHnyErmQUKGchInLlNPX21et.jpg",
+    memberIds: [
+      "usada-pekora", "shiranui-flare", "shirogane-noel", "houshou-marine",
+      "tsunomaki-watame", "tokoyami-towa", "himemori-luna", "yukihana-lamy", "momosuzu-nene", "shishiro-botan",
+      "omaru-polka", "laplus-darknesss", "takane-lui", "hakui-koyori", "kazama-iroha", "vestia-zeta",
+      "kaela-kovalskia", "kobo-kanaeru", "shiori-novella", "koseki-bijou", "nerissa-ravencroft", "fuwawa-abyssgard",
+      "mococo-abyssgard", "elizabeth-rose-bloodflame", "gigi-murin", "cecilia-immergreen", "raora-panthera", "hibikisaki-riona",
+      "koganei-niko", "mizumiya-suu", "rindo-chihaya", "kikirara-vivi",
+    ],
+    groupIds: [],
+    sheets: [
+      memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/0Tw/000000494698jj7ShYRTYAOdnDvTpOXO5JgWBPJUrAozD0Tw.jpg", ["usada-pekora", "shiranui-flare", "shirogane-noel", "houshou-marine"], "four"),
+      memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/zOb/0000004947023Tb9CMtY7I4vMMLulFXeeLhjEu0K8joNHzOb.jpg", ["tsunomaki-watame", "tokoyami-towa", "himemori-luna", "yukihana-lamy", "momosuzu-nene", "shishiro-botan"], "six"),
+      memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/gF8/000000494706Bba5erhlE9jCFN9ETw81K1U3n5KHBlHl1gF8.jpg", ["omaru-polka", "laplus-darknesss", "takane-lui", "hakui-koyori", "kazama-iroha", "vestia-zeta"], "six"),
+      memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/8VE/000000494710JNByefF6YeCFr9sKofOGBWGncXHmL5a5O8VE.jpg", ["kaela-kovalskia", "kobo-kanaeru", "shiori-novella", "koseki-bijou", "nerissa-ravencroft", "fuwawa-abyssgard"], "six"),
+      memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/Uet/000000494714vNFD5dXiQRKgkqShJrSu5rFUbZQKC75g0Uet.jpg", ["mococo-abyssgard", "elizabeth-rose-bloodflame", "gigi-murin", "cecilia-immergreen", "raora-panthera", "hibikisaki-riona"], "six"),
+      memberSheet("https://www.bandai.co.jp/candy/published/bnc_files/product/3SF/000000494718QPAPWGU9J8anYnOaCxgrNpSF1VniKhWed3SF.jpg", ["koganei-niko", "mizumiya-suu", "rindo-chihaya", "kikirara-vivi"], "four"),
+    ],
+  },
 ];
 
 const expectedCounts = new Map([
@@ -474,6 +501,7 @@ const expectedCounts = new Map([
   ["hololive-production-wafer-vol4-2025", 31],
   ["hololive-production-wafer-vol5-2026", 33],
   ["hololive-production-wafer-vol6-2026", 30],
+  ["hololive-production-wafer-vol7-2026", 32],
 ]);
 
 function getMember(id) {
@@ -611,27 +639,18 @@ const rarities = [
 const payload = {
   checkedAt,
   sourceNote:
-    "반다이 공식 제품 페이지의 수집형 웨하스 8종·301장과 2026년 11월 발매 예정 vol.7의 공식 발표를 정리했습니다. vol.6은 2026년 8월 31일 발매됐으며, vol.7은 전체 카드 이미지 공개 전까지 출시 안내로 표시합니다.",
+    "반다이 공식 제품 페이지의 수집형 웨하스 9종·333장을 정리했습니다. vol.7(전 32종)은 2026년 11월 16일 발매됐으며 공식 카드 시트를 반영했습니다.",
   sourceUrls: [
     officialProductIndexUrl,
     ...releases.map(({ sourceUrl }) => sourceUrl),
-    "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
   ],
-  upcomingReleases: [
-    {
-      id: "hololive-production-wafer-vol7-2026",
-      name: "웨하스 vol.7",
-      releaseMonth: "2026-11",
-      cardCount: 32,
-      sourceUrl: "https://www.bandai.co.jp/candy/products/2026/4570117930874000.html",
-    },
-  ],
+  upcomingReleases: [],
   releases,
   rarities,
   cards,
 };
 
-if (releases.length !== 8 || cards.length !== 301) {
+if (releases.length !== 9 || cards.length !== 333) {
   throw new Error(
     `웨하스 카탈로그 수가 올바르지 않습니다: ${releases.length}종 · ${cards.length}장`,
   );

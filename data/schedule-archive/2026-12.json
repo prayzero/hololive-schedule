@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:01:16.033Z",
+  "generatedAt": "2026-12-15T19:35:41.348Z",
   "source": "https://schedule.hololive.tv/lives/hololive",
   "sources": [
     "https://schedule.hololive.tv/lives/hololive",
@@ -12808,6 +12808,21 @@
       "branch": "JP"
     },
     {
+      "id": "CSO0Q2xi8gI",
+      "date": "2026-12-16",
+      "dateLabel": "12/16 (水)",
+      "time": "21:30",
+      "startsAt": "2026-12-16T21:30:00+09:00",
+      "name": "博衣こより",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=CSO0Q2xi8gI",
+      "videoId": "CSO0Q2xi8gI",
+      "thumbnail": "https://img.youtube.com/vi/CSO0Q2xi8gI/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "_Z0yoTUJAEI",
       "date": "2026-12-16",
       "dateLabel": "12/16 (水)",
@@ -12833,6 +12848,21 @@
       "url": "https://www.youtube.com/watch?v=cK-md_Q3EDk",
       "videoId": "cK-md_Q3EDk",
       "thumbnail": "https://img.youtube.com/vi/cK-md_Q3EDk/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "Hf99FJZpXwk",
+      "date": "2026-12-16",
+      "dateLabel": "12/16 (水)",
+      "time": "22:00",
+      "startsAt": "2026-12-16T22:00:00+09:00",
+      "name": "宙科そぴあ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=Hf99FJZpXwk",
+      "videoId": "Hf99FJZpXwk",
+      "thumbnail": "https://img.youtube.com/vi/Hf99FJZpXwk/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T11:46:11.381Z",
+  "updatedAt": "2026-12-16T18:53:00.033Z",
   "timezone": "Asia/Tokyo",
-  "totalEntries": 8606,
+  "totalEntries": 8624,
   "dates": [
     {
       "date": "2026-07-25",
@@ -726,12 +726,17 @@
     {
       "date": "2026-12-16",
       "month": "2026-12",
-      "count": 54
+      "count": 55
     },
     {
       "date": "2026-12-17",
       "month": "2026-12",
-      "count": 4
+      "count": 19
+    },
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "count": 2
     }
   ],
   "months": [
@@ -772,9 +777,9 @@
     },
     {
       "month": "2026-12",
-      "count": 895,
+      "count": 913,
       "firstDate": "2026-12-01",
-      "lastDate": "2026-12-17",
+      "lastDate": "2026-12-18",
       "url": "data/schedule-archive/2026-12.json"
     }
   ]

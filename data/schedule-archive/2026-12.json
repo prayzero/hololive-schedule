@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:16:18.802Z",
+  "generatedAt": "2026-12-17T22:55:00.499Z",
   "source": "https://schedule.hololive.tv/lives/hololive",
   "sources": [
     "https://schedule.hololive.tv/lives/hololive",
@@ -14191,8 +14191,8 @@
       "id": "uAWQa8jaNUA",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
-      "time": "05:00",
-      "startsAt": "2026-12-18T05:00:00+09:00",
+      "time": "05:18",
+      "startsAt": "2026-12-18T05:18:00+09:00",
       "name": "Raora",
       "title": null,
       "url": "https://www.youtube.com/watch?v=uAWQa8jaNUA",
@@ -14203,11 +14203,26 @@
       "branch": "JP"
     },
     {
+      "id": "B4j2YxGkSBY",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "06:00",
+      "startsAt": "2026-12-18T06:00:00+09:00",
+      "name": "角巻わため",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=B4j2YxGkSBY",
+      "videoId": "B4j2YxGkSBY",
+      "thumbnail": "https://img.youtube.com/vi/B4j2YxGkSBY/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "GLc9E8eV_68",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
-      "time": "07:00",
-      "startsAt": "2026-12-18T07:00:00+09:00",
+      "time": "07:01",
+      "startsAt": "2026-12-18T07:01:00+09:00",
       "name": "雪花ラミィ",
       "title": null,
       "url": "https://www.youtube.com/watch?v=GLc9E8eV_68",
@@ -14263,6 +14278,21 @@
       "branch": "JP"
     },
     {
+      "id": "io0ng-I3Cq0",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "18:30",
+      "startsAt": "2026-12-18T18:30:00+09:00",
+      "name": "大空スバル",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=io0ng-I3Cq0",
+      "videoId": "io0ng-I3Cq0",
+      "thumbnail": "https://img.youtube.com/vi/io0ng-I3Cq0/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "4wZQRt5M-g4",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
@@ -14278,6 +14308,21 @@
       "branch": "JP"
     },
     {
+      "id": "VlVQVB21kT4",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "18:30",
+      "startsAt": "2026-12-18T18:30:00+09:00",
+      "name": "Calli",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=VlVQVB21kT4",
+      "videoId": "VlVQVB21kT4",
+      "thumbnail": "https://img.youtube.com/vi/VlVQVB21kT4/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "z2Dwg2stYZE",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
@@ -14288,6 +14333,21 @@
       "url": "https://www.youtube.com/watch?v=z2Dwg2stYZE",
       "videoId": "z2Dwg2stYZE",
       "thumbnail": "https://img.youtube.com/vi/z2Dwg2stYZE/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "BiFPBVcznGo",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "19:00",
+      "startsAt": "2026-12-18T19:00:00+09:00",
+      "name": "轟はじめ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=BiFPBVcznGo",
+      "videoId": "BiFPBVcznGo",
+      "thumbnail": "https://img.youtube.com/vi/BiFPBVcznGo/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"
@@ -14348,6 +14408,21 @@
       "url": "https://www.youtube.com/watch?v=oYahEC95aV0",
       "videoId": "oYahEC95aV0",
       "thumbnail": "https://img.youtube.com/vi/oYahEC95aV0/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "e0ytnhhs2O4",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "22:00",
+      "startsAt": "2026-12-18T22:00:00+09:00",
+      "name": "角巻わため",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=e0ytnhhs2O4",
+      "videoId": "e0ytnhhs2O4",
+      "thumbnail": "https://img.youtube.com/vi/e0ytnhhs2O4/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"

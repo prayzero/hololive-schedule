@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:58:38.517Z",
+  "generatedAt": "2026-12-17T07:09:53.531Z",
   "source": "https://schedule.hololive.tv/lives/hololive",
   "sources": [
     "https://schedule.hololive.tv/lives/hololive",
@@ -13648,6 +13648,21 @@
       "branch": "JP"
     },
     {
+      "id": "LLjzriGZIwk",
+      "date": "2026-12-17",
+      "dateLabel": "12/17 (木)",
+      "time": "19:00",
+      "startsAt": "2026-12-17T19:00:00+09:00",
+      "name": "尾丸ポルカ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=LLjzriGZIwk",
+      "videoId": "LLjzriGZIwk",
+      "thumbnail": "https://img.youtube.com/vi/LLjzriGZIwk/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "FEWztd47v2U",
       "date": "2026-12-17",
       "dateLabel": "12/17 (木)",
@@ -13783,6 +13798,21 @@
       "branch": "JP"
     },
     {
+      "id": "Dv5fgdBYCMU",
+      "date": "2026-12-17",
+      "dateLabel": "12/17 (木)",
+      "time": "21:00",
+      "startsAt": "2026-12-17T21:00:00+09:00",
+      "name": "百鬼あやめ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=Dv5fgdBYCMU",
+      "videoId": "Dv5fgdBYCMU",
+      "thumbnail": "https://img.youtube.com/vi/Dv5fgdBYCMU/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "HBkZ4ilB-Ss",
       "date": "2026-12-17",
       "dateLabel": "12/17 (木)",
@@ -13843,6 +13873,21 @@
       "branch": "JP"
     },
     {
+      "id": "NousWDGhD_k",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "09:00",
+      "startsAt": "2026-12-18T09:00:00+09:00",
+      "name": "Shiori",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=NousWDGhD_k",
+      "videoId": "NousWDGhD_k",
+      "thumbnail": "https://img.youtube.com/vi/NousWDGhD_k/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "dcx_-8n5Xzo",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
@@ -13853,21 +13898,6 @@
       "url": "https://www.youtube.com/watch?v=dcx_-8n5Xzo",
       "videoId": "dcx_-8n5Xzo",
       "thumbnail": "https://img.youtube.com/vi/dcx_-8n5Xzo/mqdefault.jpg",
-      "avatar": null,
-      "isLive": false,
-      "branch": "JP"
-    },
-    {
-      "id": "NousWDGhD_k",
-      "date": "2026-12-18",
-      "dateLabel": "12/18 (金)",
-      "time": "11:00",
-      "startsAt": "2026-12-18T11:00:00+09:00",
-      "name": "Shiori",
-      "title": null,
-      "url": "https://www.youtube.com/watch?v=NousWDGhD_k",
-      "videoId": "NousWDGhD_k",
-      "thumbnail": "https://img.youtube.com/vi/NousWDGhD_k/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"

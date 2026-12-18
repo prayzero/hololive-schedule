@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:17:09.799Z",
+  "generatedAt": "2026-12-18T19:51:44.014Z",
   "source": "https://schedule.hololive.tv/lives/hololive",
   "sources": [
     "https://schedule.hololive.tv/lives/hololive",
@@ -14578,21 +14578,6 @@
       "branch": "JP"
     },
     {
-      "id": "pKraX7XDtxw",
-      "date": "2026-12-18",
-      "dateLabel": "12/18 (金)",
-      "time": "18:30",
-      "startsAt": "2026-12-18T18:30:00+09:00",
-      "name": "白上フブキ",
-      "title": null,
-      "url": "https://www.youtube.com/watch?v=pKraX7XDtxw",
-      "videoId": "pKraX7XDtxw",
-      "thumbnail": "https://img.youtube.com/vi/pKraX7XDtxw/mqdefault.jpg",
-      "avatar": null,
-      "isLive": false,
-      "branch": "JP"
-    },
-    {
       "id": "9-Za9JK2LB4",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
@@ -14663,6 +14648,21 @@
       "url": "https://www.youtube.com/watch?v=QF5MR5fC9Hc",
       "videoId": "QF5MR5fC9Hc",
       "thumbnail": "https://img.youtube.com/vi/QF5MR5fC9Hc/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "pKraX7XDtxw",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "18:33",
+      "startsAt": "2026-12-18T18:33:00+09:00",
+      "name": "白上フブキ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=pKraX7XDtxw",
+      "videoId": "pKraX7XDtxw",
+      "thumbnail": "https://img.youtube.com/vi/pKraX7XDtxw/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"
@@ -14983,6 +14983,21 @@
       "branch": "JP"
     },
     {
+      "id": "sAPi2fWszyI",
+      "date": "2026-12-18",
+      "dateLabel": "12/18 (金)",
+      "time": "20:45",
+      "startsAt": "2026-12-18T20:45:00+09:00",
+      "name": "姫森ルーナ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=sAPi2fWszyI",
+      "videoId": "sAPi2fWszyI",
+      "thumbnail": "https://img.youtube.com/vi/sAPi2fWszyI/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "qpR22fnJnAc",
       "date": "2026-12-18",
       "dateLabel": "12/18 (金)",
@@ -15238,6 +15253,21 @@
       "branch": "JP"
     },
     {
+      "id": "hzlxFyZnO3Y",
+      "date": "2026-12-19",
+      "dateLabel": "12/19 (土)",
+      "time": "12:00",
+      "startsAt": "2026-12-19T12:00:00+09:00",
+      "name": "Bijou",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=hzlxFyZnO3Y",
+      "videoId": "hzlxFyZnO3Y",
+      "thumbnail": "https://img.youtube.com/vi/hzlxFyZnO3Y/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "vi_9g_Miv6o",
       "date": "2026-12-19",
       "dateLabel": "12/19 (土)",
@@ -15248,6 +15278,21 @@
       "url": "https://www.youtube.com/watch?v=vi_9g_Miv6o",
       "videoId": "vi_9g_Miv6o",
       "thumbnail": "https://img.youtube.com/vi/vi_9g_Miv6o/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "HhYw2jQ3D_I",
+      "date": "2026-12-19",
+      "dateLabel": "12/19 (土)",
+      "time": "18:00",
+      "startsAt": "2026-12-19T18:00:00+09:00",
+      "name": "水宮枢",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=HhYw2jQ3D_I",
+      "videoId": "HhYw2jQ3D_I",
+      "thumbnail": "https://img.youtube.com/vi/HhYw2jQ3D_I/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"

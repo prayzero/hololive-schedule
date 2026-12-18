@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:51:44.014Z",
+  "generatedAt": "2026-12-18T23:17:49.242Z",
   "source": "https://schedule.hololive.tv/lives/hololive",
   "sources": [
     "https://schedule.hololive.tv/lives/hololive",
@@ -15163,6 +15163,36 @@
       "branch": "JP"
     },
     {
+      "id": "NFCdmSYZIOQ",
+      "date": "2026-12-19",
+      "dateLabel": "12/19 (土)",
+      "time": "06:00",
+      "startsAt": "2026-12-19T06:00:00+09:00",
+      "name": "角巻わため",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=NFCdmSYZIOQ",
+      "videoId": "NFCdmSYZIOQ",
+      "thumbnail": "https://img.youtube.com/vi/NFCdmSYZIOQ/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "9FqfAiIBOU4",
+      "date": "2026-12-19",
+      "dateLabel": "12/19 (土)",
+      "time": "07:03",
+      "startsAt": "2026-12-19T07:03:00+09:00",
+      "name": "Gigi",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=9FqfAiIBOU4",
+      "videoId": "9FqfAiIBOU4",
+      "thumbnail": "https://img.youtube.com/vi/9FqfAiIBOU4/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "nM7zsoLFqk0",
       "date": "2026-12-19",
       "dateLabel": "12/19 (土)",
@@ -15203,21 +15233,6 @@
       "url": "https://www.youtube.com/watch?v=eQgZY6Mfeu0",
       "videoId": "eQgZY6Mfeu0",
       "thumbnail": "https://img.youtube.com/vi/eQgZY6Mfeu0/mqdefault.jpg",
-      "avatar": null,
-      "isLive": false,
-      "branch": "JP"
-    },
-    {
-      "id": "koebTsNjCNw",
-      "date": "2026-12-19",
-      "dateLabel": "12/19 (土)",
-      "time": "10:45",
-      "startsAt": "2026-12-19T10:45:00+09:00",
-      "name": "Nerissa",
-      "title": null,
-      "url": "https://www.youtube.com/watch?v=koebTsNjCNw",
-      "videoId": "koebTsNjCNw",
-      "thumbnail": "https://img.youtube.com/vi/koebTsNjCNw/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"
@@ -15283,6 +15298,21 @@
       "branch": "JP"
     },
     {
+      "id": "koebTsNjCNw",
+      "date": "2026-12-19",
+      "dateLabel": "12/19 (土)",
+      "time": "13:15",
+      "startsAt": "2026-12-19T13:15:00+09:00",
+      "name": "Nerissa",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=koebTsNjCNw",
+      "videoId": "koebTsNjCNw",
+      "thumbnail": "https://img.youtube.com/vi/koebTsNjCNw/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
       "id": "HhYw2jQ3D_I",
       "date": "2026-12-19",
       "dateLabel": "12/19 (土)",
@@ -15293,6 +15323,21 @@
       "url": "https://www.youtube.com/watch?v=HhYw2jQ3D_I",
       "videoId": "HhYw2jQ3D_I",
       "thumbnail": "https://img.youtube.com/vi/HhYw2jQ3D_I/mqdefault.jpg",
+      "avatar": null,
+      "isLive": false,
+      "branch": "JP"
+    },
+    {
+      "id": "fDHG1c-OzPw",
+      "date": "2026-12-19",
+      "dateLabel": "12/19 (土)",
+      "time": "20:00",
+      "startsAt": "2026-12-19T20:00:00+09:00",
+      "name": "猫又おかゆ",
+      "title": null,
+      "url": "https://www.youtube.com/watch?v=fDHG1c-OzPw",
+      "videoId": "fDHG1c-OzPw",
+      "thumbnail": "https://img.youtube.com/vi/fDHG1c-OzPw/mqdefault.jpg",
       "avatar": null,
       "isLive": false,
       "branch": "JP"
